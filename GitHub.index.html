@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,7 +13,303 @@
             box-sizing: border-box;
             font-family: 'Roboto', sans-serif;
         }
-
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .emotional-appeal {
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-left: 5px solid #1565c0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .emotional-appeal p {
+            font-size: 18px;
+            color: #1565c0;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .thank-you {
+            text-align: center;
+            padding: 30px;
+            background-color: #e8f5e9;
+            border-radius: 8px;
+            margin-top: 30px;
+            border-left: 5px solid #388e3c;
+        }
+        
+        .thank-you h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        
+        .note {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .card h3 {
+            color: #1a237e;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e3f2fd;
+            padding-bottom: 10px;
+        }
+        
+        .availability {
+            background-color: #ffebee;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #d32f2f;
+        }
+        
+        .availability h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .contributor-info {
+            background-color: #fff8e1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #ffa000;
+        }
+        
+        .admin-section {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px dashed #ccc;
+        }
+        
+        .admin-section h3 {
+            color: #d32f2f;
+            margin-bottom: 15px;
+        }
+        
+        .password-btn {
+            background: linear-gradient(135deg, #d32f2f 0%, #f44336 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        .gdrive-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .gdrive-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .gdrive-item h4 {
+            color: #1a237e;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        
+        .edit-btn {
+            background-color: #ffa000;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        .manual-links-section {
+            background-color: #f1f8e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .manual-links-section h3 {
+            color: #33691e;
+            margin-bottom: 15px;
+        }
+        
+        .link-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .link-item h4 {
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+        
+        .link-item a {
+            color: #1565c0;
+            text-decoration: none;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 10px;
+            word-break: break-all;
+        }
+        
+        .link-item a:hover {
+            text-decoration: underline;
+        }
+        
+        .link-item p {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .download-btn:hover {
+            background: linear-gradient(135deg, #283593 0%, #3949ab 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        @media (min-width: 768px) {
+            .form-row {
+                display: flex;
+                gap: 20px;
+            }
+            
+            .form-row .form-group {
+                flex: 1;
+            }
+        }
+        
+        .donor-message {
+            background-color: #f1f8e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+            font-weight: 500;
+            color: #33691e;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .error-message {
+            color: #d32f2f;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        
+        .success-message {
+            color: #388e3c;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
@@ -22,6 +317,416 @@
             <h1>BU Books Hub - Free Resources</h1>
             <p>Access question papers and notes for your studies</p>
         </header>
+        
+        <div class="emotional-appeal">
+            <p>If you want to get your satisfied resources, remember that you have to pay - not with money, but with your current resources.</p>
+            <p>Your shared notes and question papers can help countless other students succeed in their academic journey.</p>
+            <a href="https://wa.me/919395940059" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> Donate Your Resources via WhatsApp
+            </a>
+        </div>
+        
+        <div class="donor-message">
+            <p><i class="fas fa-hand-holding-heart"></i> If you donate resources, your name will appear on our website as a contributor!</p>
+        </div>
+        
+        <!-- Manual Links Section -->
+        <div class="manual-links-section">
+            <h3><i class="fas fa-link"></i> Direct Resource Links</h3>
+            <p class="note">Access resources directly through these links</p>
+            
+            <div id="manualLinksContainer">
+                <!-- Links will be dynamically added here -->
+            </div>
+        </div>
+        
+        <div class="admin-section">
+            <h3><i class="fas fa-lock"></i> Admin Section</h3>
+            <p class="note">Enter password to edit Google Drive links and manage manual links</p>
+            <div class="form-group">
+                <label for="adminPassword">Password</label>
+                <input type="password" id="adminPassword" placeholder="Enter admin password">
+                <p id="passwordError" class="error-message hidden">Incorrect password. Please try again.</p>
+                <p id="passwordSuccess" class="success-message hidden">Access granted! You can now edit resources.</p>
+            </div>
+            <button class="password-btn" id="unlockBtn">Unlock Editing</button>
+            <button class="password-btn hidden" id="lockBtn" style="background: linear-gradient(135deg, #388e3c 0%, #4caf50 100%);">Lock Editing</button>
+            
+            <div id="gdriveEditor" class="hidden">
+                <div class="gdrive-links">
+                    <!-- Political Science -->
+                    <div class="gdrive-item">
+                        <h4>Political Science - Sem 1</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="poli" data-sem="1" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="poli" data-sem="1" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="poli" data-sem="1" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="poli" data-sem="1">Save</button>
+                    </div>
+                    
+                    <div class="gdrive-item">
+                        <h4>Political Science - Sem 2</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="poli" data-sem="2" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="poli" data-sem="2" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="poli" data-sem="2" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="poli" data-sem="2">Save</button>
+                    </div>
+                    
+                    <!-- Economics -->
+                    <div class="gdrive-item">
+                        <h4>Economics - Sem 1</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="eco" data-sem="1" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="eco" data-sem="1" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="eco" data-sem="1" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="eco" data-sem="1">Save</button>
+                    </div>
+                    
+                    <div class="gdrive-item">
+                        <h4>Economics - Sem 2</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="eco" data-sem="2" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="eco" data-sem="2" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="eco" data-sem="2" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="eco" data-sem="2">Save</button>
+                    </div>
+                    
+                    <!-- VAC1 -->
+                    <div class="gdrive-item">
+                        <h4>VAC1 - Sem 1</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="VAC1" data-sem="1" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="VAC1" data-sem="1" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="VAC1" data-sem="1" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="VAC1" data-sem="1">Save</button>
+                    </div>
+                    
+                    <!-- AEC -->
+                    <div class="gdrive-item">
+                        <h4>AEC - Sem 1</h4>
+                        <div class="form-group">
+                            <label>Google Drive Link</label>
+                            <input type="text" class="gdrive-input" data-dept="AEC" data-sem="1" placeholder="Paste Google Drive link">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Name</label>
+                            <input type="text" class="contributor-input" data-dept="AEC" data-sem="1" placeholder="Contributor name">
+                        </div>
+                        <div class="form-group">
+                            <label>Contributor Department</label>
+                            <input type="text" class="contributor-dept-input" data-dept="AEC" data-sem="1" placeholder="Contributor department">
+                        </div>
+                        <button class="edit-btn save-btn" data-dept="AEC" data-sem="1">Save</button>
+                    </div>
+                    
+                    <!-- Add more departments and semesters as needed -->
+                </div>
+                
+                <!-- Manual Links Management -->
+                <div class="manual-links-management">
+                    <h3>Manage Manual Links</h3>
+                    <div class="form-group">
+                        <label for="linkTitle">Link Title</label>
+                        <input type="text" id="linkTitle" placeholder="Enter link title">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkUrl">Link URL</label>
+                        <input type="text" id="linkUrl" placeholder="Enter URL">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkDescription">Description</label>
+                        <input type="text" id="linkDescription" placeholder="Enter description">
+                    </div>
+                    <button class="edit-btn" id="addManualLink">Add Manual Link</button>
+                    
+                    <div id="existingLinks">
+                        <h4>Existing Links</h4>
+                        <!-- Existing links will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="availability">
+            <h3>Availability Notice</h3>
+            <p>Notes are currently available only for Political Science 1st Semester and VAC1, VAC2, VAC3 courses.</p>
+            <p>Question papers are available for all departments and semesters.</p>
+        </div>
+        
+        <div class="card">
+            <h3>How It Works</h3>
+            <p>1. Browse through the available resources below</p>
+            <p>2. Click on the download button to access the resource</p>
+            <p>3. The contributor information shows who shared these resources</p>
+            <p>4. Consider donating your own resources to help others</p>
+        </div>
+        
+        <div class="thank-you">
+            <h2>Thank You to Our Contributors!</h2>
+            <p>We extend our heartfelt gratitude to all the BU students who have generously shared their resources to help others succeed.</p>
+            <p>Your contribution makes a difference in the academic journey of countless students.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>BU Books Hub &copy; 2023. All rights reserved.</p>
+        <p>Designed to help students access educational resources</p>
+    </footer>
 
+    <script>
+        // Simple JavaScript to handle form interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            const unlockBtn = document.getElementById('unlockBtn');
+            const lockBtn = document.getElementById('lockBtn');
+            const gdriveEditor = document.getElementById('gdriveEditor');
+            const adminPassword = document.getElementById('adminPassword');
+            const passwordError = document.getElementById('passwordError');
+            const passwordSuccess = document.getElementById('passwordSuccess');
+            const manualLinksContainer = document.getElementById('manualLinksContainer');
+            const addManualLinkBtn = document.getElementById('addManualLink');
+            const existingLinksContainer = document.getElementById('existingLinks');
+            
+            // Admin password (in a real application, this should be handled server-side)
+            const ADMIN_PASSWORD = "santanu800#";
+            
+            // Store Google Drive links and contributor info
+            const resourceData = {
+                'poli-1': {
+                    link: 'https://drive.google.com/drive/folders/1abc123def456?usp=sharing',
+                    contributor: 'Rahul Sharma',
+                    contributorDept: 'Political Science'
+                },
+                'poli-2': {
+                    link: 'https://drive.google.com/drive/folders/2xyz789uvw012?usp=sharing',
+                    contributor: 'Priya Singh',
+                    contributorDept: 'Political Science'
+                },
+                'eco-1': {
+                    link: 'https://drive.google.com/drive/folders/3def456ghi789?usp=sharing',
+                    contributor: 'Amit Kumar',
+                    contributorDept: 'Economics'
+                },
+                'VAC1-1': {
+                    link: 'https://drive.google.com/drive/folders/4ghi789jkl012?usp=sharing',
+                    contributor: 'Various Students',
+                    contributorDept: 'Multiple Departments'
+                },
+                'AEC-1': {
+                    link: 'https://drive.google.com/drive/folders/5jkl012mno345?usp=sharing',
+                    contributor: 'Sanjay Patel',
+                    contributorDept: 'English'
+                }
+            };
+            
+            // Store manual links
+            let manualLinks = JSON.parse(localStorage.getItem('manualLinks')) || [
+                {
+                    title: 'Political Science Semester 1 Notes',
+                    url: 'https://drive.google.com/drive/folders/1abc123def456?usp=sharing',
+                    description: 'Comprehensive notes for all units'
+                },
+                {
+                    title: 'Economics Previous Year Papers',
+                    url: 'https://drive.google.com/drive/folders/2xyz789uvw012?usp=sharing',
+                    description: 'Question papers from 2018-2022'
+                },
+                {
+                    title: 'VAC1 Study Materials',
+                    url: 'https://drive.google.com/drive/folders/3def456ghi789?usp=sharing',
+                    description: 'All in one study materials for VAC1'
+                },
+                {
+                    title: 'AEC Communication Skills',
+                    url: 'https://drive.google.com/drive/folders/4ghi789jkl012?usp=sharing',
+                    description: 'Notes and practice materials for AEC'
+                }
+            ];
+            
+            // Display manual links
+            function displayManualLinks() {
+                manualLinksContainer.innerHTML = '';
+                
+                if (manualLinks.length === 0) {
+                    manualLinksContainer.innerHTML = '<p>No manual links available yet.</p>';
+                    return;
+                }
+                
+                manualLinks.forEach((link, index) => {
+                    const linkItem = document.createElement('div');
+                    linkItem.className = 'link-item';
+                    linkItem.innerHTML = `
+                        <h4>${link.title}</h4>
+                        <p>${link.description}</p>
+                        <a href="${link.url}" target="_blank" class="download-btn">
+                            <i class="fas fa-download"></i> Download Resource
+                        </a>
+                    `;
+                    manualLinksContainer.appendChild(linkItem);
+                });
+            }
+            
+            // Display existing links in admin panel
+            function displayExistingLinks() {
+                existingLinksContainer.innerHTML = '';
+                
+                manualLinks.forEach((link, index) => {
+                    const linkItem = document.createElement('div');
+                    linkItem.className = 'link-item';
+                    linkItem.innerHTML = `
+                        <h4>${link.title}</h4>
+                        <p>${link.description}</p>
+                        <button class="edit-btn delete-link" data-index="${index}">Delete</button>
+                    `;
+                    existingLinksContainer.appendChild(linkItem);
+                });
+                
+                // Add event listeners to delete buttons
+                document.querySelectorAll('.delete-link').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const index = parseInt(this.getAttribute('data-index'));
+                        manualLinks.splice(index, 1);
+                        localStorage.setItem('manualLinks', JSON.stringify(manualLinks));
+                        displayManualLinks();
+                        displayExistingLinks();
+                    });
+                });
+            }
+            
+            // Initialize manual links display
+            displayManualLinks();
+            
+            // Handle unlock button click
+            unlockBtn.addEventListener('click', function() {
+                if (adminPassword.value === ADMIN_PASSWORD) {
+                    gdriveEditor.classList.remove('hidden');
+                    unlockBtn.classList.add('hidden');
+                    lockBtn.classList.remove('hidden');
+                    passwordError.classList.add('hidden');
+                    passwordSuccess.classList.remove('hidden');
+                    
+                    // Pre-fill the form fields with existing data
+                    document.querySelectorAll('.gdrive-item').forEach(item => {
+                        const dept = item.querySelector('.save-btn').getAttribute('data-dept');
+                        const sem = item.querySelector('.save-btn').getAttribute('data-sem');
+                        const key = `${dept}-${sem}`;
+                        
+                        if (resourceData[key]) {
+                            item.querySelector('.gdrive-input').value = resourceData[key].link;
+                            item.querySelector('.contributor-input').value = resourceData[key].contributor;
+                            item.querySelector('.contributor-dept-input').value = resourceData[key].contributorDept;
+                        }
+                    });
+                    
+                    // Display existing links in admin panel
+                    displayExistingLinks();
+                } else {
+                    passwordError.classList.remove('hidden');
+                    passwordSuccess.classList.add('hidden');
+                }
+            });
+            
+            // Handle lock button click
+            lockBtn.addEventListener('click', function() {
+                gdriveEditor.classList.add('hidden');
+                unlockBtn.classList.remove('hidden');
+                lockBtn.classList.add('hidden');
+                passwordSuccess.classList.add('hidden');
+                adminPassword.value = '';
+            });
+            
+            // Handle save buttons for Google Drive links
+            document.querySelectorAll('.save-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const dept = this.getAttribute('data-dept');
+                    const sem = this.getAttribute('data-sem');
+                    const key = `${dept}-${sem}`;
+                    
+                    const linkInput = document.querySelector(`.gdrive-input[data-dept="${dept}"][data-sem="${sem}"]`);
+                    const contributorInput = document.querySelector(`.contributor-input[data-dept="${dept}"][data-sem="${sem}"]`);
+                    const contributorDeptInput = document.querySelector(`.contributor-dept-input[data-dept="${dept}"][data-sem="${sem}"]`);
+                    
+                    resourceData[key] = {
+                        link: linkInput.value,
+                        contributor: contributorInput.value,
+                        contributorDept: contributorDeptInput.value
+                    };
+                    
+                    alert('Changes saved successfully!');
+                });
+            });
+            
+            // Handle adding manual links
+            addManualLinkBtn.addEventListener('click', function() {
+                const title = document.getElementById('linkTitle').value;
+                const url = document.getElementById('linkUrl').value;
+                const description = document.getElementById('linkDescription').value;
+                
+                if (!title || !url) {
+                    alert('Please provide at least a title and URL');
+                    return;
+                }
+                
+                manualLinks.push({
+                    title,
+                    url,
+                    description
+                });
+                
+                localStorage.setItem('manualLinks', JSON.stringify(manualLinks));
+                
+                // Clear input fields
+                document.getElementById('linkTitle').value = '';
+                document.getElementById('linkUrl').value = '';
+                document.getElementById('linkDescription').value = '';
+                
+                // Update displays
+                displayManualLinks();
+                displayExistingLinks();
+                
+                alert('Manual link added successfully!');
+            });
+        });
+    </script>
 </body>
 </html>
